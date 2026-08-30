@@ -19,17 +19,6 @@ st.set_page_config(
 # GOOGLE SEARCH CONSOLE VERIFICATION
 # ---------------------------------------------
 
-verification_code = "w6d_BT2uMGeLRDxl6ElWJEpL3f88ZLeq7QlOcGI7wjg"
-
-st.markdown(
-    f"""
-    <meta
-        name="google-site-verification"
-        content="{verification_code}"
-    >
-    """,
-    unsafe_allow_html=True
-)
 
 
 # ---------------------------------------------
