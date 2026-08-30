@@ -1,4 +1,3 @@
-```python
 import streamlit as st
 from pypdf import PdfReader
 import pandas as pd
@@ -778,4 +777,4 @@ elif page == "ℹ️ About ResumeIQ":
 
     </div>
     """, unsafe_allow_html=True)
-```
+
